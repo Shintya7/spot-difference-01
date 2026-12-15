@@ -1,12 +1,14 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Twin Lanterns entrypoint (Node 22, standard library only).
+// The game itself lives in game/: static files a desktop browser loads offline
+// (game/index.html plus its ES modules in game/src/, no library, no network).
+// Six hand-themed scenes are composed procedurally from seeds; the right-hand
+// picture carries deliberate mutations, and the player clicks each difference
+// on either panel against a countdown, with combos, hints and star ratings.
+// This program hands the entry in: it copies game/ and screenshots/ beside
+// this file to /output and writes /output/dossier.json, the summary the
+// judge reads, using the vendored make.fun library in vendor/makefun-game.ts.
+// The four screenshots are real renders of the game (cover: Harbor Dawn with
+// three differences ringed and two still hiding).
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
